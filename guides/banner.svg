@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 196" width="1120" height="196" role="img" aria-label="SRD Cockpit Manager for iRacing and SimHub">
+<defs>
+ <linearGradient id="bg"><stop stop-color="#101014"/><stop offset=".55" stop-color="#17161a"/><stop offset="1" stop-color="#370912"/></linearGradient>
+ <pattern id="hatch" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="skewX(-31)"><rect width="4" height="12" fill="#ee2343" opacity=".45"/></pattern>
+</defs>
+<rect width="1120" height="196" rx="14" fill="url(#bg)"/>
+<path fill="url(#hatch)" d="M780 0h120L780 196H660Z"/><path fill="#ce102e" d="M910 0h40L830 196h-40zM966 0h10L856 196h-10Z"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="42" y="53" font-size="17" letter-spacing="4" font-weight="700" fill="#ff536b">SIMHUB  /  IRACING</text>
+ <text x="39" y="114" font-size="51" font-weight="700" fill="#fcfcfd"><tspan fill="#ff314e" font-style="italic" font-weight="900">SRD</tspan> Cockpit Manager</text>
+ <text x="43" y="157" font-size="22" fill="#d8d8df">Save the view for each car. Keep your field of view fixed.</text>
+</g>
+<g transform="translate(1015 98)" stroke="#f4f4fa" fill="none"><circle r="53" opacity=".38"/><circle r="31" opacity=".65"/><path d="M0 -70V70M-70 0H70" opacity=".5"/><circle r="9" fill="#ff2645" stroke-width="3"/></g>
+</svg>
